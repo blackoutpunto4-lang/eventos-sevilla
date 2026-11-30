@@ -1,25 +1,7 @@
 {
- "generado": "2026-11-29T06:15:11Z",
- "total": 20,
+ "generado": "2026-11-30T06:39:15Z",
+ "total": 19,
  "eventos": [
-  {
-   "id": "fada-203",
-   "titulo": "Copa de Sevilla por Equipos 2026",
-   "fecha": "2026-10-12",
-   "hora": null,
-   "lugar": "Sevilla",
-   "tipo": "torneo",
-   "destacado": false,
-   "federacion": "exige",
-   "federacionNota": "...e la lista de octubre de 2026. Todos los jugadores habrán de tener la licencia DSA en vigor. Se podrá solicitar un bye de 0 puntos, para siguiente ronda, siempre y cuando se comuniq...",
-   "formato": "Suizo equipos · 90 min + 300 seg · 6 rondas",
-   "ritmo": "clasico",
-   "ritmoNota": "90 min",
-   "url": "https://ajedrezlocal.es/arbitros/public/eventos/bases/bases_1791134475_6e81d848.pdf",
-   "urlInfo": "https://s1.chess-results.com/Tnr1493446.aspx?lan=2&SNode=S0",
-   "fuente": "FADA",
-   "fechaFin": "2026-11-29"
-  },
   {
    "id": "divulgaus-ciclo-de-charlas-divulgativas-sobre-el-ictus-para-el-alumnado-universitario-2",
    "titulo": "Ciclo de charlas divulgativas sobre el ictus para el alumnado universitario",
@@ -102,8 +84,8 @@
    ]
   },
   {
-   "id": "cabd-3fcf62f45f",
-   "titulo": "Seminario CABD: Christmas Talk: Dr Nick Lane. University College London",
+   "id": "cabd-72e81d9dff",
+   "titulo": "Seminario CABD: Christmas Activities. Christmas Talk: Dr Nick Lane",
    "fecha": "2026-12-17",
    "hora": "12:00",
    "lugar": "Salón de actos del CABD (campus UPO)",
@@ -116,7 +98,7 @@
    "url": "https://cabd.es/actualidad/agenda/",
    "fuente": "CABD (Biología del Desarrollo)",
    "otrosIds": [
-    "cabd-72e81d9dff"
+    "cabd-3fcf62f45f"
    ]
   },
   {
