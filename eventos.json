@@ -1,22 +1,7 @@
 {
- "generado": "2026-12-01T07:38:58Z",
- "total": 21,
+ "generado": "2026-12-02T07:38:58Z",
+ "total": 20,
  "eventos": [
-  {
-   "id": "ibis-oral-therapy-for-infective-endocarditis-in-spain-the-orapat-ie-games-trial",
-   "titulo": "Oral Therapy for Infective Endocarditis in Spain. The OraPAT-IE GAMES trial",
-   "fecha": "2026-12-01",
-   "hora": "08:15",
-   "lugar": "SALÓN DE ACTOS IBiS",
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "biología",
-   "url": "https://www.ibis-sevilla.es/es/eventos/2026/12/oral-therapy-for-infective-endocarditis-in-spain-the-orapat-ie-games-trial/",
-   "fuente": "IBiS (Instituto de Biomedicina de Sevilla)"
-  },
   {
    "id": "imus-3546",
    "titulo": "Kauffman-Type Lattices for Weighted Planar Graphs: An Approach via Cob...",
