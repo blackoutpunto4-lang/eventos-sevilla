@@ -1,28 +1,13 @@
 {
- "generado": "2026-12-02T07:38:58Z",
- "total": 20,
+ "generado": "2026-12-03T07:42:35Z",
+ "total": 22,
  "eventos": [
-  {
-   "id": "imus-3546",
-   "titulo": "Kauffman-Type Lattices for Weighted Planar Graphs: An Approach via Cob...",
-   "fecha": "2026-12-02",
-   "hora": "16:30",
-   "lugar": "Seminario II (IMUS), Edificio Celestino Mutis",
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "matemáticas",
-   "url": "https://imus.us.es/#actividad/3546",
-   "fuente": "IMUS (Instituto de Matemáticas)"
-  },
   {
    "id": "imus-3550",
    "titulo": "AI can recognize unrecognizable manifolds",
    "fecha": "2026-12-03",
    "hora": "12:30",
-   "lugar": "IMUS, Edificio Celestino Mutis (Campus Reina Mercedes)",
+   "lugar": "Seminario I (IMUS), Edificio Celestino Mutis",
    "tipo": "charla",
    "destacado": false,
    "laureado": null,
@@ -99,8 +84,40 @@
    ]
   },
   {
-   "id": "cabd-3fcf62f45f",
-   "titulo": "Seminario CABD: Christmas Talk: Dr Nick Lane. University College London",
+   "id": "fsa-turina",
+   "titulo": "I Open IES Joaquin Turina",
+   "fecha": "2026-12-12",
+   "hora": null,
+   "lugar": "Provincia de Sevilla",
+   "tipo": "torneo",
+   "destacado": false,
+   "federacion": "sin_confirmar",
+   "federacionNota": "No se pudieron leer las bases (HTTP Error 404: Not Found)",
+   "formato": null,
+   "ritmo": "desconocido",
+   "ritmoNota": null,
+   "url": "https://www.fsajedrez.com/torneos/2026/turina.pdf",
+   "urlInfo": null,
+   "fuente": "Delegación Sevillana de Ajedrez"
+  },
+  {
+   "id": "imus-3552",
+   "titulo": "Nonlocal diffusion models: when does a population survive?",
+   "fecha": "2026-12-16",
+   "hora": "16:30",
+   "lugar": "Seminario II (IMUS), Edificio Celestino Mutis",
+   "tipo": "charla",
+   "destacado": false,
+   "laureado": null,
+   "laureadoTema": null,
+   "mencionaNobel": false,
+   "tema": "matemáticas",
+   "url": "https://imus.us.es/#actividad/3552",
+   "fuente": "IMUS (Instituto de Matemáticas)"
+  },
+  {
+   "id": "cabd-72e81d9dff",
+   "titulo": "Seminario CABD: Christmas Activities. Christmas Talk: Dr Nick Lane",
    "fecha": "2026-12-17",
    "hora": "12:00",
    "lugar": "Salón de actos del CABD (campus UPO)",
@@ -113,8 +130,26 @@
    "url": "https://cabd.es/actualidad/agenda/",
    "fuente": "CABD (Biología del Desarrollo)",
    "otrosIds": [
-    "cabd-72e81d9dff"
+    "cabd-3fcf62f45f"
    ]
+  },
+  {
+   "id": "fada-307",
+   "titulo": "52 Abierto Internacional \"Ciudad de Sevilla\"",
+   "fecha": "2027-01-08",
+   "hora": null,
+   "lugar": "FIBES Palacio de Congresos (Sevilla)",
+   "tipo": "torneo",
+   "destacado": false,
+   "federacion": "exige",
+   "federacionNota": "...2027 BASES 1. Participantes. Los jugadores con bandera ESP en la FIDE deberán tener licencia federativa en vigor en España para la disputa del torneo y los jugadores extranjeros deberán tener c...",
+   "formato": "Suizo · 90 min + 30 seg · 9 rondas",
+   "ritmo": "clasico",
+   "ritmoNota": "90 min + 30 s",
+   "url": "https://sevillaopenajedrez.com/bases-del-torneo/",
+   "urlInfo": "https://info64.org/52-abierto-internacional-ciudad-de-sevilla-2027",
+   "fuente": "FADA",
+   "fechaFin": "2027-01-16"
   },
   {
    "id": "fsa-52abiertointernacionalciudadde",
@@ -180,22 +215,6 @@
    "fuente": "CABD (Biología del Desarrollo)"
   },
   {
-   "id": "imus-3538",
-   "titulo": "Aproximación mediante Splines: Fundamentos y Aplicaciones",
-   "fecha": "2027-01-25",
-   "hora": null,
-   "lugar": "Instituto de Matemáticas de la Universidad de Sevilla (IMUS)",
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "matemáticas",
-   "url": "https://imus.us.es/#actividad/3538",
-   "fuente": "IMUS (Instituto de Matemáticas)",
-   "fechaFin": "2027-01-29"
-  },
-  {
    "id": "imus-3542",
    "titulo": "School on Lie algebras and related structures",
    "fecha": "2027-01-25",
@@ -210,6 +229,22 @@
    "url": "https://imus.us.es/#actividad/3542",
    "fuente": "IMUS (Instituto de Matemáticas)",
    "fechaFin": "2027-01-26"
+  },
+  {
+   "id": "imus-3538",
+   "titulo": "Aproximación mediante Splines: Fundamentos y Aplicaciones",
+   "fecha": "2027-01-25",
+   "hora": null,
+   "lugar": "Instituto de Matemáticas de la Universidad de Sevilla (IMUS)",
+   "tipo": "charla",
+   "destacado": false,
+   "laureado": null,
+   "laureadoTema": null,
+   "mencionaNobel": false,
+   "tema": "matemáticas",
+   "url": "https://imus.us.es/#actividad/3538",
+   "fuente": "IMUS (Instituto de Matemáticas)",
+   "fechaFin": "2027-01-29"
   },
   {
    "id": "cabd-33511f9e1d",
