@@ -1,52 +1,7 @@
 {
- "generado": "2026-12-03T07:42:35Z",
- "total": 22,
+ "generado": "2026-12-04T06:22:20Z",
+ "total": 20,
  "eventos": [
-  {
-   "id": "imus-3550",
-   "titulo": "AI can recognize unrecognizable manifolds",
-   "fecha": "2026-12-03",
-   "hora": "12:30",
-   "lugar": "Seminario I (IMUS), Edificio Celestino Mutis",
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "matemáticas",
-   "url": "https://imus.us.es/#actividad/3550",
-   "fuente": "IMUS (Instituto de Matemáticas)"
-  },
-  {
-   "id": "divulgaus-ciclo-de-charlas-divulgativas-sobre-el-ictus-para-el-alumnado-universitario-3",
-   "titulo": "Ciclo de charlas divulgativas sobre el ictus para el alumnado universitario",
-   "fecha": "2026-12-03",
-   "hora": "12:30",
-   "lugar": "Rectorado de la Universidad de Sevilla",
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "biología",
-   "url": "https://www.investigacion.us.es/eventos/ciclo-de-charlas-divulgativas-sobre-el-ictus-para-el-alumnado-universitario-3",
-   "fuente": "DivulgaUS (Universidad de Sevilla)"
-  },
-  {
-   "id": "ibis-anaplastic-thyroid-carcinoma-atc-from-clinical-lethality-to-novel-sirna-based-targeted-therapies",
-   "titulo": "Anaplastic thyroid carcinoma (ATC): from clinical lethality to novel siRNA-based targeted therapies",
-   "fecha": "2026-12-03",
-   "hora": "15:30",
-   "lugar": null,
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "biología",
-   "url": "https://www.ibis-sevilla.es/es/eventos/2026/12/anaplastic-thyroid-carcinoma-atc-from-clinical-lethality-to-novel-sirna-based-targeted-therapies/",
-   "fuente": "IBiS (Instituto de Biomedicina de Sevilla)"
-  },
   {
    "id": "cabd-ae3aa6d6e9",
    "titulo": "Brave new world of prokaryotic immunity",
@@ -99,6 +54,23 @@
    "url": "https://www.fsajedrez.com/torneos/2026/turina.pdf",
    "urlInfo": null,
    "fuente": "Delegación Sevillana de Ajedrez"
+  },
+  {
+   "id": "fada-308",
+   "titulo": "Supercopa de Sevilla por Equipos 2026",
+   "fecha": "2026-12-13",
+   "hora": null,
+   "lugar": "Sevilla",
+   "tipo": "torneo",
+   "destacado": false,
+   "federacion": "sin_confirmar",
+   "federacionNota": "Las bases no mencionan la licencia federativa",
+   "formato": "Suizo equipos · 90 min + 30 seg · 1 rondas",
+   "ritmo": "clasico",
+   "ritmoNota": "90 min + 30 s",
+   "url": "https://ajedrezlocal.es/arbitros/public/eventos/bases/bases_1796295075_5becea51.pdf",
+   "urlInfo": "https://s2.chess-results.com/Tnr1554802.aspx?lan=2&SNode=S0",
+   "fuente": "FADA"
   },
   {
    "id": "imus-3552",
