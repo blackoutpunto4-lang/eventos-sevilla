@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-04T06:22:20Z",
+ "generado": "2026-12-05T06:19:05Z",
  "total": 20,
  "eventos": [
   {
-   "id": "cabd-ae3aa6d6e9",
-   "titulo": "Brave new world of prokaryotic immunity",
-   "fecha": "2026-12-04",
-   "hora": "12:00",
-   "lugar": "Salón de actos del CABD (campus UPO)",
+   "id": "imus-3555",
+   "titulo": "From Dirichlet series to automorphic L-functions",
+   "fecha": "2026-12-10",
+   "hora": "12:30",
+   "lugar": "Seminario I (IMUS), Edificio Celestino Mutis",
    "tipo": "charla",
    "destacado": false,
    "laureado": null,
    "laureadoTema": null,
    "mencionaNobel": false,
-   "tema": "biología",
-   "url": "https://cabd.es/actualidad/agenda/",
-   "fuente": "CABD (Biología del Desarrollo)"
+   "tema": "matemáticas",
+   "url": "https://imus.us.es/#actividad/3555",
+   "fuente": "IMUS (Instituto de Matemáticas)"
   },
   {
    "id": "fada-74",
