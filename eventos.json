@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-05T06:19:05Z",
- "total": 20,
+ "generado": "2026-12-06T06:15:35Z",
+ "total": 19,
  "eventos": [
   {
    "id": "imus-3555",
@@ -37,23 +37,6 @@
    "otrosIds": [
     "fsa-sub2400utrera"
    ]
-  },
-  {
-   "id": "fsa-turina",
-   "titulo": "I Open IES Joaquin Turina",
-   "fecha": "2026-12-12",
-   "hora": null,
-   "lugar": "Provincia de Sevilla",
-   "tipo": "torneo",
-   "destacado": false,
-   "federacion": "sin_confirmar",
-   "federacionNota": "No se pudieron leer las bases (HTTP Error 404: Not Found)",
-   "formato": null,
-   "ritmo": "desconocido",
-   "ritmoNota": null,
-   "url": "https://www.fsajedrez.com/torneos/2026/turina.pdf",
-   "urlInfo": null,
-   "fuente": "Delegación Sevillana de Ajedrez"
   },
   {
    "id": "fada-308",
