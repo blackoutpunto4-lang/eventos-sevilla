@@ -1,7 +1,25 @@
 {
- "generado": "2026-12-11T06:57:57Z",
- "total": 18,
+ "generado": "2026-12-12T06:46:58Z",
+ "total": 21,
  "eventos": [
+  {
+   "id": "fsa-sub2400utrera",
+   "titulo": "III Abierto Internacional sub2400 \"Ciudad de Utrera\"",
+   "fecha": "2026-12-11",
+   "hora": null,
+   "lugar": "Utrera",
+   "tipo": "torneo",
+   "destacado": false,
+   "federacion": "exige",
+   "federacionNota": "...llana y Andaluza de Ajedrez. 1. Participantes. Podrán jugar todos los participantes federados que están registrados en www. gefe.net. 2. Fecha y lugar de juego. Se disputarán 7 rondas del viern...",
+   "formato": null,
+   "ritmo": "clasico",
+   "ritmoNota": "60 min + 30 s",
+   "url": "https://www.fsajedrez.com/torneos/2026/sub2400utrera.pdf",
+   "urlInfo": "https://info64.org/iii-abierto-internacional-de-ajedrez-sub-2400-ciudad-de-utrera",
+   "fuente": "Delegación Sevillana de Ajedrez",
+   "fechaFin": "2026-12-13"
+  },
   {
    "id": "fada-74",
    "titulo": "III Abierto Internacional de Ajedrez Ciudad de Utrera",
@@ -74,22 +92,21 @@
    ]
   },
   {
-   "id": "fada-307",
-   "titulo": "52 Abierto Internacional \"Ciudad de Sevilla\"",
-   "fecha": "2027-01-08",
+   "id": "fsa-iitorneoaljarasol",
+   "titulo": "II Torneo Aljarasol",
+   "fecha": "2026-12-20",
    "hora": null,
-   "lugar": "FIBES Palacio de Congresos (Sevilla)",
+   "lugar": "Mairena del Aljarafe",
    "tipo": "torneo",
    "destacado": false,
-   "federacion": "exige",
-   "federacionNota": "...2027 BASES 1. Participantes. Los jugadores con bandera ESP en la FIDE deberán tener licencia federativa en vigor en España para la disputa del torneo y los jugadores extranjeros deberán tener c...",
-   "formato": "Suizo · 90 min + 30 seg · 9 rondas",
-   "ritmo": "clasico",
-   "ritmoNota": "90 min + 30 s",
-   "url": "https://sevillaopenajedrez.com/bases-del-torneo/",
-   "urlInfo": "https://info64.org/52-abierto-internacional-ciudad-de-sevilla-2027",
-   "fuente": "FADA",
-   "fechaFin": "2027-01-16"
+   "federacion": "libre",
+   "federacionNota": "..._________ 1. Participantes El torneo está abierto a cualquier jugador federado o no federado. El aforo está limitado a 80 participantes. De producirse una ampliación de afor...",
+   "formato": null,
+   "ritmo": "desconocido",
+   "ritmoNota": null,
+   "url": "https://docs.google.com/document/d/1rSee0izuJkg-1xjA7inVytJHDei5bBGGpT0nTfWmZag/edit?usp=sharing",
+   "urlInfo": "https://s3.chess-results.com/Tnr1524291.aspx?lan=2&SNode=S0",
+   "fuente": "Delegación Sevillana de Ajedrez"
   },
   {
    "id": "fsa-52abiertointernacionalciudadde",
@@ -110,6 +127,24 @@
    "fechaFin": "2027-01-16"
   },
   {
+   "id": "fada-307",
+   "titulo": "52 Abierto Internacional \"Ciudad de Sevilla\"",
+   "fecha": "2027-01-08",
+   "hora": null,
+   "lugar": "FIBES Palacio de Congresos (Sevilla)",
+   "tipo": "torneo",
+   "destacado": false,
+   "federacion": "exige",
+   "federacionNota": "...2027 BASES 1. Participantes. Los jugadores con bandera ESP en la FIDE deberán tener licencia federativa en vigor en España para la disputa del torneo y los jugadores extranjeros deberán tener c...",
+   "formato": "Suizo · 90 min + 30 seg · 9 rondas",
+   "ritmo": "clasico",
+   "ritmoNota": "90 min + 30 s",
+   "url": "https://sevillaopenajedrez.com/bases-del-torneo/",
+   "urlInfo": "https://info64.org/52-abierto-internacional-ciudad-de-sevilla-2027",
+   "fuente": "FADA",
+   "fechaFin": "2027-01-16"
+  },
+  {
    "id": "cabd-d9b7e710ff",
    "titulo": "Host-Pathogen interactions",
    "fecha": "2027-01-15",
@@ -123,6 +158,23 @@
    "tema": "biología",
    "url": "https://cabd.es/actualidad/agenda/",
    "fuente": "CABD (Biología del Desarrollo)"
+  },
+  {
+   "id": "fsa-openciudaddealcala",
+   "titulo": "Open \"Ciudad de Alcalá\"",
+   "fecha": "2027-01-17",
+   "hora": null,
+   "lugar": "Provincia de Sevilla",
+   "tipo": "torneo",
+   "destacado": false,
+   "federacion": "sin_confirmar",
+   "federacionNota": "No se pudieron leer las bases (la página no enlaza ningún PDF de bases)",
+   "formato": null,
+   "ritmo": "desconocido",
+   "ritmoNota": null,
+   "url": "https://ajedrezoromana.com/open2027/",
+   "urlInfo": "https://s4.chess-results.com/tnrWZ.aspx?lan=1&turdet=YES&tno=1521115",
+   "fuente": "Delegación Sevillana de Ajedrez"
   },
   {
    "id": "us-148310",
