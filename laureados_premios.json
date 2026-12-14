@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-13T12:20:15Z",
+ "actualizado": "2026-12-14T07:19:04Z",
  "laureados": [
   {
    "nombre": "Aaron Naber",
@@ -39,11 +39,6 @@
   {
    "nombre": "Alain Aspect",
    "premio": "Premio Wolf de Física 2010",
-   "ambiguo": false
-  },
-  {
-   "nombre": "Alain Carpentier",
-   "premio": "Premio Lasker (investigación clínica) 2007",
    "ambiguo": false
   },
   {
@@ -463,7 +458,7 @@
   },
   {
    "nombre": "David Julius",
-   "premio": "Premio Kavli de Neurociencia 2020",
+   "premio": "Breakthrough Prize en Ciencias de la Vida 2020",
    "ambiguo": false
   },
   {
@@ -869,11 +864,6 @@
   {
    "nombre": "Ingrid Daubechies",
    "premio": "Premio Wolf de Matemáticas 2023",
-   "ambiguo": false
-  },
-  {
-   "nombre": "Jack Strominger",
-   "premio": "Premio Lasker (investigación básica) 1995",
    "ambiguo": false
   },
   {

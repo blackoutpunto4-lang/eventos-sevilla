@@ -1,45 +1,7 @@
 {
- "generado": "2026-12-13T07:21:33Z",
- "total": 18,
+ "generado": "2026-12-14T07:21:24Z",
+ "total": 16,
  "eventos": [
-  {
-   "id": "fada-74",
-   "titulo": "III Abierto Internacional de Ajedrez Ciudad de Utrera",
-   "fecha": "2026-12-11",
-   "hora": null,
-   "lugar": "Biblioteca Municipal de Utrera. Dirección: Calle Álvarez Quintero, 39, 41710 Utrera, Sevilla",
-   "tipo": "torneo",
-   "destacado": false,
-   "federacion": "exige",
-   "federacionNota": "...llana y Andaluza de Ajedrez. 1. Participantes. Podrán jugar todos los participantes federados que están registrados en www. gefe.net. 2. Fecha y lugar de juego. Se disputarán 7 rondas del viern...",
-   "formato": "Suizo · 60 min + 30 seg · 7 rondas",
-   "ritmo": "clasico",
-   "ritmoNota": "60 min + 30 s",
-   "url": "https://ajedrezlocal.es/arbitros/public/eventos/bases/bases_1785573890_bbc414c1.pdf",
-   "urlInfo": "https://info64.org/iii-abierto-internacional-de-ajedrez-sub-2400-ciudad-de-utrera",
-   "fuente": "FADA + Delegación Sevillana de Ajedrez",
-   "fechaFin": "2026-12-13",
-   "otrosIds": [
-    "fsa-sub2400utrera"
-   ]
-  },
-  {
-   "id": "fada-308",
-   "titulo": "Supercopa de Sevilla por Equipos 2026",
-   "fecha": "2026-12-13",
-   "hora": null,
-   "lugar": "Sevilla",
-   "tipo": "torneo",
-   "destacado": false,
-   "federacion": "sin_confirmar",
-   "federacionNota": "Las bases no mencionan la licencia federativa",
-   "formato": "Suizo equipos · 90 min + 30 seg · 1 rondas",
-   "ritmo": "clasico",
-   "ritmoNota": "90 min + 30 s",
-   "url": "https://ajedrezlocal.es/arbitros/public/eventos/bases/bases_1796295075_5becea51.pdf",
-   "urlInfo": "https://s2.chess-results.com/Tnr1554802.aspx?lan=2&SNode=S0",
-   "fuente": "FADA"
-  },
   {
    "id": "imus-3552",
    "titulo": "Nonlocal diffusion models: when does a population survive?",
@@ -56,8 +18,8 @@
    "fuente": "IMUS (Instituto de Matemáticas)"
   },
   {
-   "id": "cabd-72e81d9dff",
-   "titulo": "Seminario CABD: Christmas Activities. Christmas Talk: Dr Nick Lane",
+   "id": "cabd-3fcf62f45f",
+   "titulo": "Seminario CABD: Christmas Talk: Dr Nick Lane. University College London",
    "fecha": "2026-12-17",
    "hora": "12:00",
    "lugar": "Salón de actos del CABD (campus UPO)",
@@ -70,7 +32,7 @@
    "url": "https://cabd.es/actualidad/agenda/",
    "fuente": "CABD (Biología del Desarrollo)",
    "otrosIds": [
-    "cabd-3fcf62f45f"
+    "cabd-72e81d9dff"
    ]
   },
   {
