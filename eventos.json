@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-16T01:21:22Z",
- "total": 19,
+ "generado": "2026-12-16T16:05:28Z",
+ "total": 17,
  "eventos": [
   {
    "id": "imus-3552",
@@ -18,8 +18,8 @@
    "fuente": "IMUS (Instituto de Matemáticas)"
   },
   {
-   "id": "cabd-72e81d9dff",
-   "titulo": "Seminario CABD: Christmas Activities. Christmas Talk: Dr Nick Lane",
+   "id": "cabd-3fcf62f45f",
+   "titulo": "Seminario CABD: Christmas Talk: Dr Nick Lane. University College London",
    "fecha": "2026-12-17",
    "hora": "12:00",
    "lugar": "Salón de actos del CABD (campus UPO)",
@@ -32,7 +32,7 @@
    "url": "https://cabd.es/actualidad/agenda/",
    "fuente": "CABD (Biología del Desarrollo)",
    "otrosIds": [
-    "cabd-3fcf62f45f"
+    "cabd-72e81d9dff"
    ]
   },
   {
@@ -49,41 +49,6 @@
    "tema": "biología",
    "url": "https://www.ibis-sevilla.es/es/eventos/2026/12/which-microproteins-matter/",
    "fuente": "IBiS (Instituto de Biomedicina de Sevilla)"
-  },
-  {
-   "id": "fsa-iitorneoaljarasol",
-   "titulo": "II Torneo Aljarasol",
-   "fecha": "2026-12-20",
-   "hora": null,
-   "lugar": "Mairena del Aljarafe",
-   "tipo": "torneo",
-   "destacado": false,
-   "federacion": "libre",
-   "federacionNota": "..._________ 1. Participantes El torneo está abierto a cualquier jugador federado o no federado. El aforo está limitado a 80 participantes. De producirse una ampliación de afor...",
-   "formato": null,
-   "ritmo": "desconocido",
-   "ritmoNota": null,
-   "url": "https://docs.google.com/document/d/1rSee0izuJkg-1xjA7inVytJHDei5bBGGpT0nTfWmZag/edit?usp=sharing",
-   "urlInfo": "https://s3.chess-results.com/Tnr1524291.aspx?lan=2&SNode=S0",
-   "fuente": "Delegación Sevillana de Ajedrez"
-  },
-  {
-   "id": "fsa-52abiertointernacionalciudadde",
-   "titulo": "52 Abierto Internacional \"Ciudad de Sevilla\"",
-   "fecha": "2027-01-08",
-   "hora": null,
-   "lugar": "Sevilla",
-   "tipo": "torneo",
-   "destacado": false,
-   "federacion": "exige",
-   "federacionNota": "...2027 BASES 1. Participantes. Los jugadores con bandera ESP en la FIDE deberán tener licencia federativa en vigor en España para la disputa del torneo y los jugadores extranjeros deberán tener c...",
-   "formato": null,
-   "ritmo": "clasico",
-   "ritmoNota": "90 min + 30 s",
-   "url": "https://sevillaopenajedrez.com/",
-   "urlInfo": null,
-   "fuente": "Delegación Sevillana de Ajedrez",
-   "fechaFin": "2027-01-16"
   },
   {
    "id": "fada-307",
@@ -104,6 +69,24 @@
    "fechaFin": "2027-01-16"
   },
   {
+   "id": "fsa-52abiertointernacionalciudadde",
+   "titulo": "52 Abierto Internacional \"Ciudad de Sevilla\"",
+   "fecha": "2027-01-08",
+   "hora": null,
+   "lugar": "Sevilla",
+   "tipo": "torneo",
+   "destacado": false,
+   "federacion": "exige",
+   "federacionNota": "...2027 BASES 1. Participantes. Los jugadores con bandera ESP en la FIDE deberán tener licencia federativa en vigor en España para la disputa del torneo y los jugadores extranjeros deberán tener c...",
+   "formato": null,
+   "ritmo": "clasico",
+   "ritmoNota": "90 min + 30 s",
+   "url": "https://sevillaopenajedrez.com/",
+   "urlInfo": null,
+   "fuente": "Delegación Sevillana de Ajedrez",
+   "fechaFin": "2027-01-16"
+  },
+  {
    "id": "cabd-d9b7e710ff",
    "titulo": "Host-Pathogen interactions",
    "fecha": "2027-01-15",
@@ -117,23 +100,6 @@
    "tema": "biología",
    "url": "https://cabd.es/actualidad/agenda/",
    "fuente": "CABD (Biología del Desarrollo)"
-  },
-  {
-   "id": "fsa-openciudaddealcala",
-   "titulo": "Open \"Ciudad de Alcalá\"",
-   "fecha": "2027-01-17",
-   "hora": null,
-   "lugar": "Provincia de Sevilla",
-   "tipo": "torneo",
-   "destacado": false,
-   "federacion": "sin_confirmar",
-   "federacionNota": "No se pudieron leer las bases (la página no enlaza ningún PDF de bases)",
-   "formato": null,
-   "ritmo": "desconocido",
-   "ritmoNota": null,
-   "url": "https://ajedrezoromana.com/open2027/",
-   "urlInfo": "https://s4.chess-results.com/tnrWZ.aspx?lan=1&turdet=YES&tno=1521115",
-   "fuente": "Delegación Sevillana de Ajedrez"
   },
   {
    "id": "us-148310",
