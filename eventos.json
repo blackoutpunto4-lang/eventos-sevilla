@@ -1,25 +1,10 @@
 {
- "generado": "2026-12-16T16:05:28Z",
- "total": 17,
+ "generado": "2026-12-17T11:47:11Z",
+ "total": 16,
  "eventos": [
   {
-   "id": "imus-3552",
-   "titulo": "Nonlocal diffusion models: when does a population survive?",
-   "fecha": "2026-12-16",
-   "hora": "16:30",
-   "lugar": "Seminario II (IMUS), Edificio Celestino Mutis",
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "matemáticas",
-   "url": "https://imus.us.es/#actividad/3552",
-   "fuente": "IMUS (Instituto de Matemáticas)"
-  },
-  {
-   "id": "cabd-3fcf62f45f",
-   "titulo": "Seminario CABD: Christmas Talk: Dr Nick Lane. University College London",
+   "id": "cabd-72e81d9dff",
+   "titulo": "Seminario CABD: Christmas Activities. Christmas Talk: Dr Nick Lane",
    "fecha": "2026-12-17",
    "hora": "12:00",
    "lugar": "Salón de actos del CABD (campus UPO)",
@@ -32,7 +17,7 @@
    "url": "https://cabd.es/actualidad/agenda/",
    "fuente": "CABD (Biología del Desarrollo)",
    "otrosIds": [
-    "cabd-72e81d9dff"
+    "cabd-3fcf62f45f"
    ]
   },
   {
