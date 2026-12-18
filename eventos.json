@@ -1,40 +1,7 @@
 {
- "generado": "2026-12-17T11:47:11Z",
- "total": 16,
+ "generado": "2026-12-18T11:27:20Z",
+ "total": 14,
  "eventos": [
-  {
-   "id": "cabd-72e81d9dff",
-   "titulo": "Seminario CABD: Christmas Activities. Christmas Talk: Dr Nick Lane",
-   "fecha": "2026-12-17",
-   "hora": "12:00",
-   "lugar": "Salón de actos del CABD (campus UPO)",
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "biología",
-   "url": "https://cabd.es/actualidad/agenda/",
-   "fuente": "CABD (Biología del Desarrollo)",
-   "otrosIds": [
-    "cabd-3fcf62f45f"
-   ]
-  },
-  {
-   "id": "ibis-which-microproteins-matter",
-   "titulo": "Which microproteins matter?",
-   "fecha": "2026-12-17",
-   "hora": "15:00",
-   "lugar": "SALÓN DE ACTOS IBiS",
-   "tipo": "charla",
-   "destacado": false,
-   "laureado": null,
-   "laureadoTema": null,
-   "mencionaNobel": false,
-   "tema": "biología",
-   "url": "https://www.ibis-sevilla.es/es/eventos/2026/12/which-microproteins-matter/",
-   "fuente": "IBiS (Instituto de Biomedicina de Sevilla)"
-  },
   {
    "id": "fada-307",
    "titulo": "52 Abierto Internacional \"Ciudad de Sevilla\"",
