@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T06:43:45Z",
+ "actualizado": "2026-12-21T13:06:37Z",
  "laureados": [
   {
    "nombre": "Adam Riess",
@@ -76,12 +76,6 @@
   {
    "nombre": "Carlo Rubbia",
    "premio": "Nobel de Física 1984",
-   "ambiguo": false,
-   "alias": []
-  },
-  {
-   "nombre": "Claude Cohen-Tannoudji",
-   "premio": "Nobel de Física 1997",
    "ambiguo": false,
    "alias": []
   },
@@ -1528,12 +1522,6 @@
   {
    "nombre": "Vernon Smith",
    "premio": "Nobel de Economía 2002",
-   "ambiguo": false,
-   "alias": []
-  },
-  {
-   "nombre": "William Nordhaus",
-   "premio": "Nobel de Economía 2018",
    "ambiguo": false,
    "alias": []
   },
