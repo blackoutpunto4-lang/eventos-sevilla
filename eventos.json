@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-22T12:48:24Z",
- "total": 15,
+ "generado": "2026-12-23T12:27:27Z",
+ "total": 16,
  "eventos": [
   {
    "id": "fada-307",
@@ -37,6 +37,21 @@
    "urlInfo": null,
    "fuente": "Delegación Sevillana de Ajedrez",
    "fechaFin": "2027-01-16"
+  },
+  {
+   "id": "imus-3560",
+   "titulo": "Control Theory: Foundations, Methods, and New Directions",
+   "fecha": "2027-01-08",
+   "hora": "10:30",
+   "lugar": "Seminario I (IMUS), Edificio Celestino Mutis",
+   "tipo": "charla",
+   "destacado": false,
+   "laureado": null,
+   "laureadoTema": null,
+   "mencionaNobel": false,
+   "tema": "matemáticas",
+   "url": "https://imus.us.es/#actividad/3560",
+   "fuente": "IMUS (Instituto de Matemáticas)"
   },
   {
    "id": "cabd-d9b7e710ff",
